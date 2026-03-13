@@ -1,0 +1,5 @@
+amazon:
+  url: https://amazon.com
+  timeout: 10
+  image:
+    url: https://amazon.com/images
