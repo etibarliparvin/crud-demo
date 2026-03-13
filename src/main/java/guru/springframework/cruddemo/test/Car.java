@@ -16,13 +16,13 @@ public class Car {
     private Double distance;
 
     @PostConstruct
-    public void build() {
-        System.out.println("PostConstruct is activated");
+    public void postConstruct() {
+        System.out.println("Car object created");
     }
 
     @PreDestroy
-    public void destroy() {
-        System.out.println("PreDestroy is activated");
+    public void preDestroy() {
+        System.out.println("Car object destroyed");
     }
 
 }

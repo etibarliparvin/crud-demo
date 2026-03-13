@@ -19,8 +19,14 @@ public class CrudDemoApplication implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        Object student = context.getBean("student");
-        System.out.println(student);
+        Object object1 = context.getBean("car");
+        Car car1 = (Car) object1;
+        System.out.println(System.identityHashCode(car1));
+
+        Object object2 = context.getBean("car");
+        Car car2 = (Car) object2;
+        System.out.println(System.identityHashCode(car2));
+//        System.out.println(student);
 //        foo1();
 //        foo2();
     }
